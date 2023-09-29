@@ -36,7 +36,7 @@
             ├──githubInfo.ini  (FILE)
             └──NXUpdateTracker.nro  (FILE)
 ---
-## BROWSER VERSION (Pc / Smartphone / [KFC Ice Cream Machine](https://www.reddit.com/r/memes/comments/p7el6n/there_is_also_someone_who_tweeted_from_a/))
+## BROWSER VERSION (Pc / Smartphone / [KFC Ice Cream Machine](https://i.imgur.com/vuHhnTf_d.webp?maxwidth=760&fidelity=grand))
 - STEP 1: [Download](https://github.com/F-l-a/NXUpdateTracker/releases/latest) `NXUpdateTracker.html` from the latest release.
 
 - STEP 2: Open `NXUpdateTracker.html` with a text editor (like Notepad) and insert your repository info and your API token. -> Get these in the [SWITCH](https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide/#switch-version) part (`STEP 1` and `STEP 2`).
