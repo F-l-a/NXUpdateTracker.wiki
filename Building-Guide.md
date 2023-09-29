@@ -5,8 +5,8 @@
 			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Installation-Guide">Installation guide</a></td>
 			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide">Usage guide</a></td>
 			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki">Home</a></td>
-			<td><a href="">How it works</a></td>
-			<td><a href="">Known issues</a></td>
+			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/How-it-works">How it works</a></td>
+			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Troubleshooting">Troubleshooting</a></td>
 		</tr>
 	</table>
 </div>
