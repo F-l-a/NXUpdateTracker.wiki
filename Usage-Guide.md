@@ -18,7 +18,7 @@
 
 - STEP 3: [Download](https://github.com/F-l-a/NXUpdateTracker/releases/latest) `NXUpdateTracker.zip` from the latest release and extract it (You can skip this step if you already have the latest release).
 
-- STEP 4: Open `/switch/NXUpdateTracker/githubInfo.ini` with a text editor (like Notepad) and insert your repository info and your API token.
+- STEP 4: Open `/switch/NXUpdateTracker/githubInfo.ini` with a text editor (like Notepad) and insert your repository info and your API token. -> Get these in `STEP 1` and `STEP 2`.
 
    example `githubInfo.ini` content (this is only an example. use your own info):
   
