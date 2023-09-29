@@ -1,0 +1,36 @@
+<div align="center">
+	<table>
+		<tr><td colspan="5" align="center">NXUpdateTracker guide - Quick jump to</td></tr>
+		<tr>
+			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Installation-Guide">Installation guide</a></td>
+			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki">Home</a></td>
+			<td><a href="">Building guide</a></td>
+			<td><a href="">How it works</a></td>
+			<td><a href="">Known issues</a></td>
+		</tr>
+	</table>
+</div>
+
+# Usage Guide
+- STEP 1: Create a repository and the `Versions.json` file -> Follow [How to create a Github repository](https://github.com/F-l-a/NXUpdateTracker/blob/main/Guides/Repository/README.md#How-to-create-a-Github-repository)
+
+- STEP 2: Get a Github API token -> Follow [How to generate a Github API token](https://github.com/F-l-a/NXUpdateTracker/blob/main/Guides/Token/README.md#how-to-generate-a-github-api-token)
+
+- STEP 3: [Download](https://github.com/F-l-a/NXUpdateTracker/releases/latest) `NXUpdateTracker.zip` from the latest release and extract it (You can skip this step if you already have the latest release).
+
+- STEP 4: Open `/switch/NXUpdateTracker/githubInfo.ini` with a text editor (like Notepad) and insert your repository info and your API token.
+
+   example `githubInfo.ini` content (this is only an example. use your own info):
+  
+      API_TOKEN = qwertyuiopasdfghjklzxcvbnm1234567890
+      OWNER = F-l-a
+      REPO = NXUpdateTracker
+      FILE_PATH = Versions.json
+
+- STEP 5: Put the files inside the SD card. Your SD tree needs to be like this:
+
+      SD  (ROOT)
+      └──switch  (FOLDER)
+         └──NXUpdateTracker  (FOLDER)
+            ├──githubInfo.ini  (FILE)
+            └──NXUpdateTracker.nro  (FILE)
