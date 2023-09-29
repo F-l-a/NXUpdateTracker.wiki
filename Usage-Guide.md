@@ -12,9 +12,9 @@
 </div>
 
 # Usage Guide
-- STEP 1: Create a repository and the `Versions.json` file -> Follow [How to create a Github repository](https://github.com/F-l-a/NXUpdateTracker/blob/main/Guides/Repository/README.md#How-to-create-a-Github-repository)
+- STEP 1: Create a repository and the `Versions.json` file -> Follow [How to create a Github repository](https://github.com/F-l-a/NXUpdateTracker/wiki/%5BUSAGE-GUIDE%5D-How-to-create-a-Github-repository)
 
-- STEP 2: Get a Github API token -> Follow [How to generate a Github API token](https://github.com/F-l-a/NXUpdateTracker/blob/main/Guides/Token/README.md#how-to-generate-a-github-api-token)
+- STEP 2: Get a Github API token -> Follow [How to generate a Github API token](https://github.com/F-l-a/NXUpdateTracker/wiki/%5BUSAGE-GUIDE%5D-How-to-generate-a-Github-API-token)
 
 - STEP 3: [Download](https://github.com/F-l-a/NXUpdateTracker/releases/latest) `NXUpdateTracker.zip` from the latest release and extract it (You can skip this step if you already have the latest release).
 
