@@ -6,7 +6,7 @@
 			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide">Usage guide</a></td>
 			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Building-Guide">Building guide</a></td>
 			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki">Home</a></td>
-			<td><a href="">Troubleshooting</a></td>
+			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Troubleshooting">Troubleshooting</a></td>
 		</tr>
 	</table>
 </div>
