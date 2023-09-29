@@ -1,0 +1,19 @@
+# NXUpdateTracker Guides
+<div align="center" border>
+	<p align="center">A local HTML page that helps you track the version numbers of [Switch] homebrew applications</p>
+	<table>
+		<tr>
+			<td><img src="https://raw.githubusercontent.com/F-l-a/NXUpdateTracker/main/icon.jpg" alt="NXUpdateTracker icon"></td>
+			<td>
+				<table>
+					<tr><td colspan="2" align="center">Quick jump to</td></tr>
+					<tr><td><a href="">Installation guide</a></td><td>Install the app</td></tr>
+					<tr><td><a href="">Usage guide</a></td><td>Setup the app [Required]</td></tr>
+					<tr><td><a href="">Building guide</a></td><td>Advanced info</td></tr>
+					<tr><td><a href="">How it works</a></td><td>App logic</td></tr>
+					<tr><td><a href="">Known issues</a></td><td>Issues list</td></tr>
+				<table>
+			</td>
+		</tr>
+	</table>
+</div>
