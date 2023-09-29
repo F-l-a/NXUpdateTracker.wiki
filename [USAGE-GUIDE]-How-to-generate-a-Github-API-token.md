@@ -1,3 +1,13 @@
+<div align="center">
+	<table>
+		<tr><td colspan="5" align="center">NXUpdateTracker - USAGE GUIDE</td></tr>
+		<tr>
+			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki">Home</a></td>
+			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide">Go back to Usage guide</a></td>
+		</tr>
+	</table>
+</div>
+
 # How to generate a Github API token
 
 - STEP 1: Go [here](https://github.com/settings/tokens)
@@ -17,4 +27,4 @@
 
   <img src="https://raw.githubusercontent.com/F-l-a/NXUpdateTracker/main/Guides/Token/4.png">
 ---
-- STEP 6: Put your token inside the `/switch/NXUpdateTracker/githubInfo.ini` file
+- (STEP 6: Put your token inside the `/switch/NXUpdateTracker/githubInfo.ini` file. If you are following the [Usage Guide](https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide), this will be explained later)
