@@ -15,4 +15,4 @@
 # Installation Guide
 - STEP 1: [Download](https://github.com/F-l-a/NXUpdateTracker/releases/latest) `NXUpdateTracker.zip` from the latest release
 - STEP 2: Extract `NXUpdateTracker.zip` and copy its contents inside the root of your SD card
-- STEP 3: To use all the functions of the app, you need to modify `/switch/NXUpdateTracker/githubInfo.ini`. Go to [Usage Guide](https://github.com/F-l-a/NXUpdateTracker#Usage-Guide)
+- STEP 3: To use all the functions of the app, you need to modify `/switch/NXUpdateTracker/githubInfo.ini`. Go to [Usage Guide](https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide)
