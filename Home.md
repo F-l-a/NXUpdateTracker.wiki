@@ -6,11 +6,12 @@
 			<td>
 				<table>
 					<tr><td colspan="2" align="center">Quick jump to</td></tr>
-					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Installation-Guide">Installation guide</a></td><td>Install the app</td></tr>
-					<tr><td><a href="">Usage guide</a></td><td>Setup the app [Required]</td></tr>
-					<tr><td><a href="">Building guide</a></td><td>Advanced info</td></tr>
-					<tr><td><a href="">How it works</a></td><td>App logic</td></tr>
-					<tr><td><a href="">Known issues</a></td><td>Issues list</td></tr>
+					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Installation-Guide">Installation guide</a></td>
+<td>Install the app</td></tr>
+					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide">Usage guide</a></td><td>Setup the app [Required]</td></tr>
+					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Building-Guide">Building guide</td><td>Advanced info</td></tr>
+					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/How-it-works">How it works</td><td>App logic</td></tr>
+					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Troubleshooting">Troubleshooting</a></td><td>Issues list</td></tr>
 				<table>
 			</td>
 		</tr>
