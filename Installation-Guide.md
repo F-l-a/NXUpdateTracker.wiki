@@ -2,7 +2,7 @@
 	<table>
 		<tr><td colspan="5" align="center">NXUpdateTracker guide - Quick jump to</td></tr>
 		<tr>
-			<td><a href="">Installation guide</a></td>
+			<td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki">Home</a></td>
 			<td><a href="">Usage guide</a></td>
 			<td><a href="">Building guide</a></td>
 			<td><a href="">How it works</a></td>
