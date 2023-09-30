@@ -12,6 +12,7 @@
 					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Building-Guide">Building guide</td><td>Advanced info</td></tr>
 					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/How-it-works">How it works</td><td>App logic</td></tr>
 					<tr><td><a href="https://github.com/F-l-a/NXUpdateTracker/wiki/Troubleshooting">Troubleshooting</a></td><td>Issues list</td></tr>
+					<tr><td><a href="https://f-l-a.github.io/NXUpdateTracker/">Demo Version</a></td><td>Try the app</td></tr>
 				<table>
 			</td>
 		</tr>
