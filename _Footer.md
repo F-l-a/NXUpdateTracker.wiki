@@ -1,1 +1,1 @@
-<p align="center">NXUpdateTracker - F-l-a</p>
+<p align="center"><span>NXUpdateTracker - F-l-a</span> - <span><a href="https://f-l-a.github.io/NXUpdateTracker/">DEMO VERSION</a></span></p>
