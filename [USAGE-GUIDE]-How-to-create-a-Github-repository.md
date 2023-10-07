@@ -31,6 +31,10 @@
 
   <img src="https://raw.githubusercontent.com/F-l-a/NXUpdateTracker/main/Guides/Repository/5.png">
 ---
-- (STEP 7: Put the info (OWNER-REPO-FILE_PATH) inside the `/switch/NXUpdateTracker/githubInfo.ini` file. If you are following the [Usage Guide](https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide), this will be explained later)
+- STEP 7: Redo STEP 5 and STEP 6, with [this](https://raw.githubusercontent.com/F-l-a/FlaSwitch/main/Visibility.json) file. File Name: `Visibility.json`
 
-  <img src="https://raw.githubusercontent.com/F-l-a/NXUpdateTracker/main/Guides/Repository/6.png">
+  <img src="https://raw.githubusercontent.com/F-l-a/NXUpdateTracker/main/Guides/Repository/7.png">
+---
+- (STEP 8: Put the info (OWNER-REPO-FILE_PATH-FILE_VISIBILITY) inside the `/switch/NXUpdateTracker/githubInfo.ini` file. If you are following the [Usage Guide](https://github.com/F-l-a/NXUpdateTracker/wiki/Usage-Guide), this will be explained later)
+
+  <img src="https://raw.githubusercontent.com/F-l-a/NXUpdateTracker/main/Guides/Repository/6bis.png">
