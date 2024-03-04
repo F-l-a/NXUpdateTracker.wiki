@@ -12,7 +12,7 @@
 </div>
 
 # Building Guide
-- STEP 1: Set up the environment. [Here](https://blog.teamneptune.net/getting-started-with-nintendo-switch-homebrew-development/)'s a guide.
+- STEP 1: Set up the environment. [Here](https://web.archive.org/web/20230606170231/https://blog.teamneptune.net/getting-started-with-nintendo-switch-homebrew-development/)'s a guide.
 - STEP 2: [Download](https://github.com/F-l-a/NXUpdateTracker/archive/refs/heads/main.zip) this repository inside the docker environment.
 - STEP 3: Start the container, go inside the repository folder and run `make`.
 
